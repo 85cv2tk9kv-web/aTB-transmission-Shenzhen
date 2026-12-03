@@ -23,8 +23,8 @@ This repository contains code and configuration files used for statistical analy
 
 Analyses were performed using:
 
-- R version 4.3.1
-- BEAST version 2.7.7
+- R version 4.4.1
+- BEAST version 2.7.6
 - BREATH version 0.0.1
 
 
