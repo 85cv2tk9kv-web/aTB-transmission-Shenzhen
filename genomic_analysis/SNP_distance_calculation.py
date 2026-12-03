@@ -1,6 +1,6 @@
-# 提取 list_1248 中菌株的两两 SNP 距离
-# 输入文件: distance_new4560.txt, list_175.txt
-# 输出文件: distance_175.txt
+# Extract pairwise SNP distances for the strains listed in list_175.txt
+# Input files:  distance_new4560.txt, list_175.txt
+# Output file:  distance_175.txt
 
 input_file = "distance_new4560.txt"
 list_file = "list_175.txt"
